@@ -2,8 +2,6 @@ import java.util.*;
 import java.lang.*;
 import java.io.*;
 
-import java.util.*;
-
 class Codechef
 {
     static final long MOD = 1000000007L;
